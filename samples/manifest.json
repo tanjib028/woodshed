@@ -1,0 +1,307 @@
+{
+ "drums": {
+  "kick": {
+   "loud": [
+    "drums/kick-loud-1.flac",
+    "drums/kick-loud-2.flac",
+    "drums/kick-loud-3.flac",
+    "drums/kick-loud-4.flac"
+   ],
+   "soft": [
+    "drums/kick-soft-1.flac",
+    "drums/kick-soft-2.flac"
+   ]
+  },
+  "snare": {
+   "loud": [
+    "drums/snare-loud-1.flac",
+    "drums/snare-loud-2.flac",
+    "drums/snare-loud-3.flac",
+    "drums/snare-loud-4.flac"
+   ],
+   "soft": [
+    "drums/snare-soft-1.flac",
+    "drums/snare-soft-2.flac"
+   ]
+  },
+  "htom": {
+   "loud": [
+    "drums/htom-loud-1.flac",
+    "drums/htom-loud-2.flac",
+    "drums/htom-loud-3.flac",
+    "drums/htom-loud-4.flac"
+   ],
+   "soft": [
+    "drums/htom-soft-1.flac",
+    "drums/htom-soft-2.flac"
+   ]
+  },
+  "ltom": {
+   "loud": [
+    "drums/ltom-loud-1.flac",
+    "drums/ltom-loud-2.flac",
+    "drums/ltom-loud-3.flac",
+    "drums/ltom-loud-4.flac"
+   ],
+   "soft": [
+    "drums/ltom-soft-1.flac",
+    "drums/ltom-soft-2.flac"
+   ]
+  },
+  "hat": {
+   "loud": [
+    "drums/hat-loud-1.flac",
+    "drums/hat-loud-2.flac",
+    "drums/hat-loud-3.flac",
+    "drums/hat-loud-4.flac"
+   ],
+   "soft": [
+    "drums/hat-soft-1.flac",
+    "drums/hat-soft-2.flac"
+   ]
+  },
+  "open": {
+   "loud": [
+    "drums/open-loud-1.flac",
+    "drums/open-loud-2.flac",
+    "drums/open-loud-3.flac",
+    "drums/open-loud-4.flac"
+   ],
+   "soft": [
+    "drums/open-soft-1.flac",
+    "drums/open-soft-2.flac"
+   ]
+  },
+  "ride": {
+   "loud": [
+    "drums/ride-loud-1.flac",
+    "drums/ride-loud-2.flac",
+    "drums/ride-loud-3.flac",
+    "drums/ride-loud-4.flac"
+   ],
+   "soft": [
+    "drums/ride-soft-1.flac",
+    "drums/ride-soft-2.flac"
+   ]
+  },
+  "bell": {
+   "loud": [
+    "drums/bell-loud-1.flac",
+    "drums/bell-loud-2.flac",
+    "drums/bell-loud-3.flac",
+    "drums/bell-loud-4.flac"
+   ],
+   "soft": [
+    "drums/bell-soft-1.flac",
+    "drums/bell-soft-2.flac"
+   ]
+  },
+  "crash": {
+   "loud": [
+    "drums/crash-loud-1.flac",
+    "drums/crash-loud-2.flac",
+    "drums/crash-loud-3.flac",
+    "drums/crash-loud-4.flac"
+   ],
+   "soft": [
+    "drums/crash-soft-1.flac",
+    "drums/crash-soft-2.flac"
+   ]
+  },
+  "china": {
+   "loud": [
+    "drums/china-loud-1.flac",
+    "drums/china-loud-2.flac",
+    "drums/china-loud-3.flac",
+    "drums/china-loud-4.flac"
+   ],
+   "soft": [
+    "drums/china-soft-1.flac",
+    "drums/china-soft-2.flac"
+   ]
+  }
+ },
+ "bass": {
+  "28": "bass/28.flac",
+  "29": "bass/29.flac",
+  "30": "bass/30.flac",
+  "31": "bass/31.flac",
+  "32": "bass/32.flac",
+  "33": "bass/33.flac",
+  "34": "bass/34.flac",
+  "35": "bass/35.flac",
+  "36": "bass/36.flac",
+  "37": "bass/37.flac",
+  "38": "bass/38.flac",
+  "39": "bass/39.flac",
+  "40": "bass/40.flac"
+ },
+ "acoustic": {
+  "40": "acoustic/40.flac",
+  "41": "acoustic/41.flac",
+  "43": "acoustic/43.flac",
+  "45": "acoustic/45.flac",
+  "47": "acoustic/47.flac",
+  "48": "acoustic/48.flac",
+  "50": "acoustic/50.flac",
+  "52": "acoustic/52.flac",
+  "53": "acoustic/53.flac",
+  "54": "acoustic/54.flac",
+  "55": "acoustic/55.flac",
+  "56": "acoustic/56.flac",
+  "57": "acoustic/57.flac",
+  "58": "acoustic/58.flac",
+  "59": "acoustic/59.flac",
+  "60": "acoustic/60.flac",
+  "61": "acoustic/61.flac",
+  "62": "acoustic/62.flac",
+  "63": "acoustic/63.flac",
+  "64": "acoustic/64.flac",
+  "65": "acoustic/65.flac",
+  "66": "acoustic/66.flac",
+  "67": "acoustic/67.flac",
+  "69": "acoustic/69.flac",
+  "70": "acoustic/70.flac",
+  "71": "acoustic/71.flac",
+  "72": "acoustic/72.flac",
+  "73": "acoustic/73.flac",
+  "74": "acoustic/74.flac",
+  "75": "acoustic/75.flac",
+  "76": "acoustic/76.flac",
+  "77": "acoustic/77.flac",
+  "78": "acoustic/78.flac",
+  "79": "acoustic/79.flac"
+ },
+ "electric": {
+  "36": "electric/36.flac",
+  "41": "electric/41.flac",
+  "45": "electric/45.flac",
+  "48": "electric/48.flac",
+  "52": "electric/52.flac",
+  "55": "electric/55.flac",
+  "59": "electric/59.flac",
+  "64": "electric/64.flac",
+  "67": "electric/67.flac",
+  "71": "electric/71.flac",
+  "74": "electric/74.flac",
+  "80": "electric/80.flac"
+ },
+ "heavy": {
+  "36": [
+   "heavy/36-1.flac",
+   "heavy/36-2.flac",
+   "heavy/36-3.flac",
+   "heavy/36-4.flac"
+  ],
+  "40": [
+   "heavy/40-1.flac",
+   "heavy/40-2.flac",
+   "heavy/40-3.flac",
+   "heavy/40-4.flac"
+  ],
+  "41": [
+   "heavy/41-1.flac",
+   "heavy/41-2.flac",
+   "heavy/41-3.flac",
+   "heavy/41-4.flac"
+  ],
+  "45": [
+   "heavy/45-1.flac",
+   "heavy/45-2.flac",
+   "heavy/45-3.flac",
+   "heavy/45-4.flac"
+  ],
+  "48": [
+   "heavy/48-1.flac",
+   "heavy/48-2.flac",
+   "heavy/48-3.flac",
+   "heavy/48-4.flac"
+  ],
+  "50": [
+   "heavy/50-1.flac",
+   "heavy/50-2.flac",
+   "heavy/50-3.flac",
+   "heavy/50-4.flac"
+  ],
+  "52": [
+   "heavy/52-1.flac",
+   "heavy/52-2.flac",
+   "heavy/52-3.flac",
+   "heavy/52-4.flac"
+  ],
+  "55": [
+   "heavy/55-1.flac",
+   "heavy/55-2.flac",
+   "heavy/55-3.flac",
+   "heavy/55-4.flac"
+  ],
+  "59": [
+   "heavy/59-1.flac",
+   "heavy/59-2.flac",
+   "heavy/59-3.flac",
+   "heavy/59-4.flac"
+  ],
+  "61": [
+   "heavy/61-1.flac",
+   "heavy/61-2.flac",
+   "heavy/61-3.flac",
+   "heavy/61-4.flac"
+  ],
+  "64": [
+   "heavy/64-1.flac",
+   "heavy/64-2.flac",
+   "heavy/64-3.flac",
+   "heavy/64-4.flac"
+  ],
+  "67": [
+   "heavy/67-1.flac",
+   "heavy/67-2.flac",
+   "heavy/67-3.flac",
+   "heavy/67-4.flac"
+  ],
+  "71": [
+   "heavy/71-1.flac",
+   "heavy/71-2.flac",
+   "heavy/71-3.flac",
+   "heavy/71-4.flac"
+  ],
+  "72": [
+   "heavy/72-1.flac",
+   "heavy/72-2.flac",
+   "heavy/72-3.flac",
+   "heavy/72-4.flac"
+  ],
+  "74": [
+   "heavy/74-1.flac",
+   "heavy/74-2.flac",
+   "heavy/74-3.flac"
+  ],
+  "77": [
+   "heavy/77-1.flac",
+   "heavy/77-2.flac",
+   "heavy/77-3.flac",
+   "heavy/77-4.flac"
+  ]
+ },
+ "piano": {
+  "33": "piano/33.flac",
+  "36": "piano/36.flac",
+  "39": "piano/39.flac",
+  "42": "piano/42.flac",
+  "45": "piano/45.flac",
+  "48": "piano/48.flac",
+  "51": "piano/51.flac",
+  "54": "piano/54.flac",
+  "57": "piano/57.flac",
+  "60": "piano/60.flac",
+  "63": "piano/63.flac",
+  "66": "piano/66.flac",
+  "69": "piano/69.flac",
+  "72": "piano/72.flac",
+  "75": "piano/75.flac",
+  "78": "piano/78.flac",
+  "81": "piano/81.flac",
+  "84": "piano/84.flac",
+  "87": "piano/87.flac"
+ }
+}

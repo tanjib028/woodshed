@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woodshed</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%231d2b2a'/><path d='M3 5h4v2H3zM7 9h6v2H7z' fill='%23ff7a4d'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"></header>
+<main id="main"></main>
+<footer>Every instrument is a recording of the real thing. <button class="link" data-do="credits">Who played them</button></footer>
+<section id="visuals" aria-label="Visuals" hidden>
+  <canvas aria-hidden="true"></canvas>
+  <div class="controls">
+    <button data-do="visuals-play">▶ Play my song</button>
+    <label class="file"><input id="file" type="file" accept="audio/*"><span id="file-name">Load a song file</span></label>
+    <audio controls hidden></audio>
+    <button data-do="visuals-mine" hidden>Back to my song</button>
+    <label>Points <select id="corners"><option>4</option><option>5</option><option>7</option><option selected>11</option></select></label>
+    <button data-do="visuals-full">Full screen</button>
+    <button data-do="visuals-close">Close</button>
+  </div>
+</section>
+<p id="notice" role="status" hidden></p>
+<dialog id="dialog"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
